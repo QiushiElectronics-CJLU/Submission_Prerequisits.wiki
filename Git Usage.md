@@ -1,7 +1,5 @@
 # Git 速查手册（快速入门）
 
-[toc]
-
 ## 推荐视频
 
 [![](https://i0.hdslb.com/bfs/archive/7f3faf4b7601037099e92d7b5abca2905daef67a.jpg@672w_378h_1c_!web-search-common-cover.avif)](https://www.bilibili.com/video/BV1Hkr7YYEh8)
